@@ -61,6 +61,6 @@ Hardware Requirements
 - USB cable for programming and power.
 - Optional: logic level shifter if MCU voltage differs from sensor/module requirements.
 
-Author
+Author-
 
 Ayush1Sikarwar (GitHub)
